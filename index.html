@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio - Maycon Sales</title>
+    <link rel="stylesheet" href="stayle.css">
+    <!-- Fonte Poppins do Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <style>/* Reset e fontes */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Poppins", sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+            color: #f4f4f9;
+            line-height: 1.6;
+        }
+        
+        /* Container centralizado */
+        .container {
+            width: 90%;
+            max-width: 1000px;
+            margin: auto;
+            padding: 40px 20px;
+        }
+        
+        /* Header */
+        header {
+            text-align: center;
+            padding: 50px 20px;
+        }
+        
+        header img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            border: 4px solid #4cafef;
+            margin-bottom: 15px;
+        }
+        
+        header h1 {
+            font-size: 2.5rem;
+            color: #4cafef;
+            margin-bottom: 10px;
+        }
+        
+        header p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+        
+        /* Seção: Stack */
+        .stack {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin: 40px 0;
+        }
+        
+        .stack li {
+            background: #4cafef;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 30px;
+            font-weight: bold;
+            transition: 0.3s;
+            cursor: default;
+        }
+        
+        .stack li:hover {
+            background: #2f92c6;
+            transform: scale(1.1);
+        }
+        
+        /* Seção de Projetos */
+        .projects {
+            margin: 50px 0;
+        }
+        
+        .projects h2 {
+            text-align: center;
+            margin-bottom: 25px;
+            font-size: 2rem;
+            color: #4cafef;
+        }
+        
+        .project-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+        
+        .project-card {
+            background: #1e1e2f;
+            padding: 20px;
+            border-radius: 12px;
+            text-align: center;
+            transition: 0.3s;
+        }
+        
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+        }
+        
+        .project-card h3 {
+            color: #4cafef;
+            margin-bottom: 10px;
+        }
+        
+        /* Contatos */
+        #info {
+            text-align: center;
+            margin: 50px 0;
+        }
+        
+        #info ul {
+            list-style: none;
+            padding: 0;
+            margin-bottom: 20px;
+        }
+        
+        #info li {
+            margin: 5px 0;
+            font-size: 1rem;
+        }
+        
+        a {
+            color: #4cafef;
+            text-decoration: none;
+        }
+        
+        a:hover {
+            text-decoration: underline;
+        }
+        
+        button {
+            background: #4cafef;
+            border: none;
+            padding: 12px 20px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 1rem;
+            color: white;
+            transition: 0.3s;
+        }
+        
+        button:hover {
+            background: #2f92c6;
+            transform: translateY(-2px);
+        }</style>
+</head>
+<body>
+   <div class="container">
+       <!-- Header -->
+       <header>
+            <img src="https://avatars.githubusercontent.com/u/177069885?v=4" alt="Foto de perfil">
+            <h1>Maycon Sales</h1>
+            <p>Software Developer</p>
+       </header> 
+
+       <!-- Tecnologias -->
+       <section>
+           <ul class="stack">
+                <li>🐍 Python</li>
+                <li>🌐 HTML</li>
+                <li>⚡ JavaScript</li>
+                <li>🎨 CSS</li>
+                <li>☁️ Cloud</li>
+           </ul>
+       </section>
+
+       <!-- Projetos -->
+       <section class="projects">
+           <h2>Projetos</h2>
+           <div class="project-grid">
+               <div class="project-card">
+                   <h3>Projeto 1</h3>
+                   <p>Descrição rápida do projeto.</p>
+               </div>
+               <div class="project-card">
+                   <h3>Projeto 2</h3>
+                   <p>Descrição rápida do projeto.</p>
+               </div>
+               <div class="project-card">
+                   <h3>Projeto 3</h3>
+                   <p>Descrição rápida do projeto.</p>
+               </div>
+           </div>
+       </section>
+
+       <!-- Contato -->
+       <div id="info">
+            <ul>
+                <li>📧 salesmaycondefreitas@gmail.com</li>
+                <li>💻 <a href="https://github.com/maycon" target="_blank">GitHub</a></li>
+            </ul>
+            <a href="mailto:salesmaycondefreitas@gmail.com"><button>Enviar Email</button></a>
+       </div>
+   </div>
+</body>
+</html>
